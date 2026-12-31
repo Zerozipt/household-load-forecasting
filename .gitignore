@@ -1,0 +1,19 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Large raw data, downloaded weights & training caches (reproducible from code)
+CourseLab/
+data/
+raw/
+cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npz
+*.zip
+results/predictions.csv

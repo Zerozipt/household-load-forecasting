@@ -1,0 +1,21 @@
+{
+  "python": "3.13.2",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "device": "cpu",
+  "mode": "full",
+  "tag": "v1",
+  "gpu": null,
+  "cuda": null,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.10.0",
+    "torch": "2.16.0",
+    "torchvision": "0.29.2",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.2",
+    "pillow": "13.0.0",
+    "chronos-forecasting": "2.2.2"
+  }
+}

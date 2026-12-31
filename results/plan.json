@@ -1,0 +1,28 @@
+{
+  "source": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "mu": 1.0918681621551514,
+  "sd": 0.9239994883537292,
+  "seeds": [
+    42,
+    73,
+    101
+  ],
+  "cutoffs": [
+    "2009-07-01",
+    "2010-01-01"
+  ],
+  "history": 168,
+  "horizon": 24,
+  "original_columns": [
+    "Global_active_power",
+    "Global_reactive_power",
+    "Voltage",
+    "Global_intensity",
+    "Sub_metering_1",
+    "Sub_metering_2",
+    "Sub_metering_3"
+  ],
+  "train": 571,
+  "valid": 128,
+  "test": 210
+}

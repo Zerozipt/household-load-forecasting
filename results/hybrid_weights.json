@@ -1,0 +1,15 @@
+{
+  "selection_split": "valid",
+  "selection_metric": "MAE",
+  "Hybrid_LSTM_ET": {
+    "w_LSTM_ens": 0.75,
+    "w_ETcalendar": 0.25,
+    "valid_MAE": 0.4137348670405448
+  },
+  "Hybrid_3Model": {
+    "w_LSTM_ens": 0.45,
+    "w_ETcalendar": 0.15,
+    "w_Bolt": 0.4,
+    "valid_MAE": 0.40381647217218536
+  }
+}
