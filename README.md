@@ -54,7 +54,7 @@ household-load-forecasting/
 
 1. **克隆仓库并创建虚拟环境（Python 3.10–3.13）**：
    ```bash
-   git clone <YOUR_REPO_URL>
+   git clone https://github.com/Zerozipt/household-load-forecasting.git
    cd household-load-forecasting
    python3 -m venv .venv
    source .venv/bin/activate   # Windows: .venv\Scripts\activate
